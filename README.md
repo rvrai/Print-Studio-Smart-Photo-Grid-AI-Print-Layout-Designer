@@ -1,21 +1,9 @@
-<<<<<<< HEAD
-# React + Vite
+# Print Studio Smart Photo Grid AI Print Layout Designer
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## Live Interactive Demo
 
-Currently, two official plugins are available:
+<a href="https://rvrai.github.io/Print-Studio-Smart-Photo-Grid-AI-Print-Layout-Designer/" target="_blank">
+  <img src="./preview.png" width="100%" />
+</a>
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
-
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
-=======
-# Print-Studio-Smart-Photo-Grid-AI-Print-Layout-Designer
-A modern React-based A4 print layout designer that allows users to create customizable photo grids for printing on A4, A5, Letter, and Legal paper sizes. Features drag-and-resize grids, precise centimeter-based print sizing, image crop controls, fit/fill modes, zoom, rotation, AI-powered image extend support, and professional print-ready layouts.
->>>>>>> 0fd8359709a0c345e4aa247e998b5437459efa18
+Click image to open full interactive editor.

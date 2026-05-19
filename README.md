@@ -1,9 +1,25 @@
 # Print Studio Smart Photo Grid AI Print Layout Designer
 
-## Live Interactive Demo
+<p align="center">
+  <a href="https://rvrai.github.io/Print-Studio-Smart-Photo-Grid-AI-Print-Layout-Designer/">
+    <img src="./assets/live-preview.gif" width="100%" />
+  </a>
+</p>
 
-<a href="https://rvrai.github.io/Print-Studio-Smart-Photo-Grid-AI-Print-Layout-Designer/" target="_blank">
-  <img src="./preview.png" width="100%" />
-</a>
+## 🚀 Interactive Live Demo
 
-Click image to open full interactive editor.
+👉 Click here to open the live editor: [open](https://rvrai.github.io/Print-Studio-Smart-Photo-Grid-AI-Print-Layout-Designer/)
+
+<iframe
+  src="https://rvrai.github.io/Print-Studio-Smart-Photo-Grid-AI-Print-Layout-Designer/"
+  width="100%"
+  height="900"
+></iframe>
+
+Features:
+- Drag & Resize Photo Slots
+- Exact CM-based Printing
+- A4/A5/Letter Support
+- Real-time Preview
+- Touch Support
+- Multi-image Layout Designer

@@ -8,7 +8,7 @@
 
 ## 🚀 Interactive Live Demo
 
-👉 Click here to open the live editor: [open](https://rvrai.github.io/Print-Studio-Smart-Photo-Grid-AI-Print-Layout-Designer/)
+👉 Click here to open the live editor: [Demo](https://rvrai.github.io/Print-Studio-Smart-Photo-Grid-AI-Print-Layout-Designer/)
 
 
 Features:

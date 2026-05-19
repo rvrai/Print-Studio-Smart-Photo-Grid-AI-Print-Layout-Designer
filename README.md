@@ -1,0 +1,2 @@
+# Print-Studio-Smart-Photo-Grid-AI-Print-Layout-Designer
+A modern React-based A4 print layout designer that allows users to create customizable photo grids for printing on A4, A5, Letter, and Legal paper sizes. Features drag-and-resize grids, precise centimeter-based print sizing, image crop controls, fit/fill modes, zoom, rotation, AI-powered image extend support, and professional print-ready layouts.
